@@ -1,1 +1,1 @@
-Welcome to the spring-boot-qna wiki!
+미션5 Ajax와 XHR을 이용한 답변 추가, 삭제 기능을 구현하면서 학습한 내용을 정리한다. 
